@@ -4,6 +4,7 @@ body{
 }
 section#login{
     width: 80vw;
+    height: 280px;
 }
 
 section#login > div#imagem{
@@ -14,5 +15,11 @@ section#login > div#imagem{
 section#login > div#formulario{
     float: right;
     width: 70%;
+}
+div.campo input{
+    width: 80%;
+}
+div.campo label{
+    width: 20%;
 }
 
