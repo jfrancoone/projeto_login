@@ -14,3 +14,7 @@ section#login > div#formulario{
    float: left;
    width: 50%; 
 }
+div#formulario > p {
+    font-size: 1.2em;
+    text-indent: 20px;
+}
